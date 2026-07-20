@@ -54,10 +54,18 @@ export default function BlogIndexPage() {
                   <div className="blog-meta">
                     <time dateTime={post.date}>{formatDate(post.date)}</time>
                     {post.author ? <> · {post.author}</> : null}
+                    <> · {post.readingTime} min read</>
                     {post.draft ? <> · Draft</> : null}
                   </div>
                   <h2>{post.title}</h2>
                   <p>{post.description}</p>
+                  {post.tags && post.tags.length > 0 ? (
+                    <ul className="blog-tags" aria-label="Topics">
+                      {post.tags.slice(0, 3).map((tag) => (
+                        <li key={tag}>{tag}</li>
+                      ))}
+                    </ul>
+                  ) : null}
                 </Link>
               ))}
             </div>

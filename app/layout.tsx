@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, JetBrains_Mono } from "next/font/google";
 import { Footer } from "@/components/Footer";
+import { MobileCTA } from "@/components/MobileCTA";
 import { Nav } from "@/components/Nav";
 import { siteConfig } from "@/lib/site";
 import "./globals.css";
@@ -28,23 +29,15 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: "BoundPro",
-    title: "BoundPro — A and D Software for Federal Firearms Licensees",
+    title: "BoundPro — Bound Book Software for Federal Firearms Licensees",
     description:
-      "Modern A and D Software for FFLs. Electronic bound book, 4473 with QR-code buyer signing, NFA tracking, and one-click ATF compliance packs.",
+      "Modern bound book software for FFLs. Electronic A&D book, 4473 with QR-code buyer signing, NFA tracking, and one-click ATF compliance packs.",
     url: siteConfig.url,
-    images: [
-      {
-        url: siteConfig.ogImage,
-        width: 1200,
-        height: 800,
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "BoundPro — A and D Software for FFLs",
-    description: "The modern A and D Software built for Federal Firearms Licensees.",
-    images: [siteConfig.ogImage],
+    title: "BoundPro — Bound Book Software for FFLs",
+    description: "Modern bound book software built for Federal Firearms Licensees.",
   },
   icons: {
     icon: [{ url: "/images/logo.svg", type: "image/svg+xml" }],
@@ -63,6 +56,7 @@ export default function RootLayout({
         <Nav />
         <main>{children}</main>
         <Footer />
+        <MobileCTA />
       </body>
     </html>
   );

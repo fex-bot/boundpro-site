@@ -3,7 +3,7 @@ export function HomeBody() {
     <>
       <section className="hero">
           <div className="container hero-inner">
-            <h1>The #1 <span className="accent">A and D Software</span><br />for Federal Firearms Licensees</h1>
+            <h1>The #1 <span className="accent">Bound Book Software</span><br />for Federal Firearms Licensees</h1>
             <p className="hero-sub">
               Replace your paper bound book with a fully searchable electronic A&amp;D ledger.
               Complete Form 4473s in minutes — not hours — with QR-code buyer signing,
@@ -217,9 +217,13 @@ export function HomeBody() {
                   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> White-glove onboarding</li>
                   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Dedicated account manager</li>
                 </ul>
-                <div className="pricing-cta"><a className="btn btn-secondary btn-lg" href="/pricing">Talk to sales</a></div>
+                <div className="pricing-cta"><a className="btn btn-secondary btn-lg" href="mailto:sales@boundpro.app?subject=BoundPro%20Enterprise%20demo">Book a demo</a></div>
               </div>
             </div>
+
+            <p style={{ textAlign: "center", marginTop: "36px", color: "var(--slate-500)", fontSize: "14px" }}>
+              14-day free trial · No credit card required · No per-4473 fees · Cancel anytime
+            </p>
           </div>
         </section>
 
@@ -227,39 +231,39 @@ export function HomeBody() {
         <section>
           <div className="container">
             <div className="section-head">
-              <span className="section-eyebrow">From the back counter</span>
-              <h2>What FFLs actually say.</h2>
-              <p>Sample feedback from dealers piloting BoundPro. Names changed, opinions are theirs.</p>
+              <span className="section-eyebrow">Why we built it</span>
+              <h2>Built by people who've worked the back counter.</h2>
+              <p>BoundPro comes from years spent running bound books, sweating NICS windows, and prepping for ATF inspections — not from a compliance lab.</p>
             </div>
 
             <div className="testimonials">
               <article className="testimonial">
-                <p className="testimonial-quote">"Switched from FastBound after seven years. The QR code on the buyer's own phone alone saves me a tablet and 10 minutes per transfer. Migration took 38 minutes for 11,000 entries."</p>
+                <div className="feature-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
+                </div>
+                <p className="testimonial-quote">Every field mirrors 27 CFR § 478.125 and ATF Ruling 2016-1. We designed the ledger around the regulation first, then made it fast.</p>
                 <div className="testimonial-author">
-                  <span className="testimonial-avatar" aria-hidden="true">JM</span>
-                  <div>
-                    <strong>Jerry M.</strong> · Single-location FFL, Tennessee
-                  </div>
+                  <div><strong>Compliance-first by design</strong></div>
                 </div>
               </article>
 
               <article className="testimonial">
-                <p className="testimonial-quote">"The 3310.12 auto-detection caught a long-gun sale to an Arizona buyer that I would have missed. That single feature is worth the subscription. ATF inspection went smoothly with the audit pack."</p>
+                <div className="feature-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 2L4 5v6c0 5 3 9 8 11 5-2 8-6 8-11V5l-8-3z"/><path d="M9 12l2 2 4-4"/></svg>
+                </div>
+                <p className="testimonial-quote">3310.4 and 3310.12 detection, business-day NICS math, and a hash-chained audit log are standard — the small stuff that keeps you out of trouble at inspection.</p>
                 <div className="testimonial-author">
-                  <span className="testimonial-avatar" aria-hidden="true">AT</span>
-                  <div>
-                    <strong>Alex T.</strong> · 3-store retailer, California
-                  </div>
+                  <div><strong>The details that matter</strong></div>
                 </div>
               </article>
 
               <article className="testimonial">
-                <p className="testimonial-quote">"We're a Class III shop running suppressors and SBRs. The NFA registry plus dealer-sample workflow is the cleanest I've used. Form 4 status updates appear without us touching anything."</p>
+                <div className="feature-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+                </div>
+                <p className="testimonial-quote">Real humans help you migrate from FastBound, Orchid, or Easybound — and stay on chat if you get stuck. Start free and see it with your own book.</p>
                 <div className="testimonial-author">
-                  <span className="testimonial-avatar" aria-hidden="true">RD</span>
-                  <div>
-                    <strong>Rachel D.</strong> · NFA dealer, Texas
-                  </div>
+                  <div><strong>We help you switch</strong></div>
                 </div>
               </article>
             </div>

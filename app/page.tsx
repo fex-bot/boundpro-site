@@ -1,20 +1,11 @@
 import type { Metadata } from "next";
 import { HomeBody } from "@/components/pages/HomeBody";
+import { JsonLd } from "@/components/JsonLd";
 import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "BoundPro — The #1 A and D Software for Federal Firearms Licensees" },
+  title: { absolute: "Bound Book Software for FFLs — Electronic A&D Book | BoundPro" },
   description: siteConfig.description,
-  keywords: [
-    "A and D Software",
-    "FFL software",
-    "bound book software",
-    "ATF Form 4473 software",
-    "electronic A and D book",
-    "FFL compliance software",
-    "NFA tracking",
-    "electronic bound book",
-  ],
   alternates: { canonical: "/" },
 };
 
@@ -36,7 +27,7 @@ const softwareLd = {
   applicationCategory: "BusinessApplication",
   operatingSystem: "Web",
   description:
-    "A and D Software for Federal Firearms Licensees — electronic bound book, Form 4473, NFA registry, NICS tracking, and ATF-ready compliance reports.",
+    "Bound book software for Federal Firearms Licensees — electronic A&D book, Form 4473, NFA registry, NICS tracking, and ATF-ready compliance reports.",
   offers: {
     "@type": "Offer",
     price: "29.00",
@@ -44,17 +35,20 @@ const softwareLd = {
   },
 };
 
+const websiteLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "BoundPro",
+  url: siteConfig.url,
+  description: siteConfig.description,
+};
+
 export default function HomePage() {
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationLd) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareLd) }}
-      />
+      <JsonLd data={organizationLd} />
+      <JsonLd data={softwareLd} />
+      <JsonLd data={websiteLd} />
       <HomeBody />
     </>
   );

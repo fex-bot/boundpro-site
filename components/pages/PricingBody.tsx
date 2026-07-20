@@ -3,7 +3,7 @@ export function PricingBody() {
     <>
       <section className="page-hero">
           <div className="container">
-            <h1>Pricing for the modern A and D Software.</h1>
+            <h1>Pricing for modern bound book software.</h1>
             <p>One transparent monthly price per FFL. No per-4473 fees, no per-transaction fees, no setup charge. Cancel anytime.</p>
           </div>
         </section>

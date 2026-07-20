@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { AboutBody } from "@/components/pages/AboutBody";
+import { JsonLd } from "@/components/JsonLd";
+import { breadcrumbLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "About",
@@ -14,5 +16,15 @@ export const metadata: Metadata = {
 };
 
 export default function AboutPage() {
-  return <AboutBody />;
+  return (
+    <>
+      <JsonLd
+        data={breadcrumbLd([
+          { name: "Home", path: "/" },
+          { name: "About", path: "/about" },
+        ])}
+      />
+      <AboutBody />
+    </>
+  );
 }

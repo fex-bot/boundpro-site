@@ -1,0 +1,68 @@
+---
+title: "How to switch from FastBound: a step-by-step migration guide"
+description: "A practical guide to migrating your FFL bound book off FastBound — exporting your data, preserving line numbers, verifying the import, and going live without a compliance gap."
+date: "2026-07-19"
+author: "BoundPro"
+tags: ["Migration", "Bound Book"]
+takeaways:
+  - "You can migrate off FastBound without losing history — line numbers and acquisition dates carry over."
+  - "Export your A&D data and 4473 archive from FastBound before you start; keep a copy."
+  - "Run both systems in parallel briefly, verify the import, then set a clean cut-over date."
+  - "There is no compliance gap if you record every transaction in exactly one system on any given day."
+---
+
+Switching bound book software feels risky — it&rsquo;s your most important record, and nobody wants a gap the week an inspector shows up. The good news: migrating off **FastBound** is a well-trodden path, and done in the right order it&rsquo;s low-drama. Here&rsquo;s the step-by-step.
+
+## Before you start: what you&rsquo;re moving
+
+Two things need to come across:
+
+1. **Your Acquisition & Disposition records** — the bound book itself, with line numbers, dates, and open/closed dispositions.
+2. **Your Form 4473 archive** — the completed forms you&rsquo;re required to [retain for 20 years](/blog/atf-bound-book-requirements).
+
+Keep your historical records intact regardless of where you land; you&rsquo;re adding a new system for going-forward entries, not deleting the past.
+
+## Step 1 — Export your data from FastBound
+
+From your FastBound account, export your **A&D records to CSV**. Export the full history, not just open items — you want the complete ledger so line numbers stay continuous. Download your **4473 archive** as well. Save both to a location you control (not just the vendor&rsquo;s cloud); a local copy is cheap insurance.
+
+## Step 2 — Map and import
+
+A good [electronic bound book](/electronic-bound-book) ships an importer with a **pre-built FastBound column mapping**, so you&rsquo;re not hand-matching fields. The flow should be: upload your CSV → the tool maps columns → you **preview** the result → you commit. The critical thing to confirm at preview: **line numbers and acquisition dates are preserved exactly.** If an importer renumbers your entries, stop — that breaks the continuity your book depends on.
+
+With BoundPro, this step is included as **free white-glove migration** on every plan; you can hand us the export and we&rsquo;ll do the mapping and verification with you.
+
+## Step 3 — Verify the import
+
+Before you rely on the new system, spot-check it:
+
+- Pick 10–15 known firearms and confirm each acquisition and disposition matches.
+- Confirm **open dispositions** (in-stock items) carried over as open, and closed ones as closed.
+- Check a few **multiple-sale** situations to confirm history is intact.
+- Reconcile your **physical inventory count** against the imported open items.
+
+If the counts reconcile and your spot-checks match, the import is sound.
+
+## Step 4 — Choose a clean cut-over date
+
+You avoid a compliance gap by following one rule: **on any given day, every transaction is recorded in exactly one system.** Pick a cut-over date. Through that date, entries go in FastBound; from the next day, entries go in the new system. Don&rsquo;t split a single day across both books.
+
+Some dealers run a short **parallel period** — entering a day or two of transactions in both systems — purely to build confidence. That&rsquo;s fine; just be clear which system is the system of record from the cut-over date forward.
+
+## Step 5 — Go live and keep your old records
+
+After cut-over:
+
+- Record all new acquisitions and dispositions in the new system, in real time.
+- **Retain** your FastBound exports and 4473 archive for the required retention period. Migrating doesn&rsquo;t erase your obligation to keep the historical records.
+- Confirm your inspection/[audit export](/features#audit) in the new system produces a complete record across the imported history plus new entries.
+
+## Will there be a compliance gap?
+
+No — not if you follow Step 4. Your obligation is a complete, current record; keeping one authoritative book per day satisfies that. Migrating the history means your record stays continuous, and retaining the old exports covers retention.
+
+## Ready to move?
+
+If you&rsquo;re weighing it, start with the [FastBound alternative comparison](/compare/fastbound-alternative) to see what changes, then [start a 14-day free trial](https://app.boundpro.app/signup). Migration is free and we&rsquo;ll run the import and verification with you — most shops are live in an afternoon.
+
+*General information, not legal advice. Confirm retention and recordkeeping obligations against current ATF requirements; the FFL holder remains responsible for compliance during and after a migration.*

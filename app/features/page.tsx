@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import { FeaturesBody } from "@/components/pages/FeaturesBody";
+import { JsonLd } from "@/components/JsonLd";
+import { breadcrumbLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Features",
+  title: "Electronic Bound Book & 4473 Software — Features",
   description:
-    "Every BoundPro feature in detail — electronic A&D ledger, Form 4473 with QR-code buyer signing, NICS tracking, 3310 auto-detection, NFA registry, multi-FFL, API, and audit mode.",
+    "Every BoundPro feature in detail — electronic A&D bound book, Form 4473 with QR-code buyer signing, NICS tracking, 3310 auto-detection, NFA registry, multi-FFL, API, and audit mode.",
   alternates: { canonical: "/features" },
   openGraph: {
     title: "BoundPro Features — A and D Software for FFLs",
@@ -15,5 +17,15 @@ export const metadata: Metadata = {
 };
 
 export default function FeaturesPage() {
-  return <FeaturesBody />;
+  return (
+    <>
+      <JsonLd
+        data={breadcrumbLd([
+          { name: "Home", path: "/" },
+          { name: "Features", path: "/features" },
+        ])}
+      />
+      <FeaturesBody />
+    </>
+  );
 }

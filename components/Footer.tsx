@@ -30,6 +30,20 @@ export function Footer() {
             </ul>
           </div>
           <div className="footer-col">
+            <h4>Solutions</h4>
+            <ul>
+              <li>
+                <Link href="/atf-bound-book-software">ATF bound book software</Link>
+              </li>
+              <li>
+                <Link href="/electronic-bound-book">Electronic bound book</Link>
+              </li>
+              <li>
+                <Link href="/compare/fastbound-alternative">FastBound alternative</Link>
+              </li>
+            </ul>
+          </div>
+          <div className="footer-col">
             <h4>Company</h4>
             <ul>
               <li>

@@ -1,29 +1,64 @@
 ---
 title: "What “ATF-compliant” means for electronic A&D books"
-description: "A plain-language look at 27 CFR § 478.125 and ATF Ruling 2016-1 — the rules that authorize cloud-based bound books for FFLs."
+description: "A plain-language look at 27 CFR § 478.125 and ATF Ruling 2016-1 — the rules that authorize cloud-based bound books for FFLs, and what to look for in electronic bound book software."
 date: "2026-07-18"
+updated: "2026-07-19"
 author: "BoundPro"
+tags: ["ATF Compliance", "Bound Book", "Recordkeeping"]
+takeaways:
+  - "Two rules govern an electronic A&D book: 27 CFR § 478.125 (what to record) and ATF Ruling 2016-1 (permission to keep it electronically)."
+  - "A compliant electronic bound book preserves line numbers, logs corrections instead of erasing them, and is tamper-evident."
+  - "The ATF does not certify or “approve” individual software — be skeptical of that claim."
+  - "The FFL holder remains legally responsible for record accuracy, whatever software they use."
 ---
 
-Dealers hear “ATF-compliant” on every product page. Here’s what that phrase actually points to for an electronic Acquisition & Disposition ledger.
+Every bound book product page says “ATF-compliant.” Almost none of them explain what the phrase points to. If you’re an FFL evaluating [electronic bound book software](/electronic-bound-book), it’s worth knowing exactly which rules matter — so you can tell a real compliance claim from marketing.
 
-## 27 CFR § 478.125
+There are really just two documents that govern an electronic Acquisition & Disposition record: **27 CFR § 478.125** (what the record must contain) and **ATF Ruling 2016-1** (permission to keep it electronically). Here’s what each one actually requires.
 
-This is the federal regulation that defines what an A&D record must contain. The practical takeaway for software: columns and structure should mirror the regulation — manufacturer/importer, model, serial, type, caliber/gauge, receipt, and disposition — with line numbers preserved.
+## 27 CFR § 478.125 — what the record must contain
 
-## ATF Ruling 2016-1
+This is the federal regulation that defines the Acquisition & Disposition record itself. It predates computers entirely — it’s the rule behind the paper “bound book.” For software, the practical takeaway is that the electronic record has to capture the same information, in the same structure:
 
-This ruling (and related guidance) is what authorizes **cloud-based** electronic bound books, with specific safeguards around integrity, retention, and access for inspection.
+- Manufacturer and/or importer
+- Model
+- Serial number
+- Type
+- Caliber or gauge
+- Date and source of **acquisition**
+- Date and details of **disposition** (including the transferee and the 4473 reference)
 
-In BoundPro that shows up as:
+Two details trip up a lot of systems. First, **line numbers must be preserved** — your record is a continuous, numbered ledger, not a spreadsheet you can freely re-sort and lose your place in. Second, **corrections are logged, not erased.** If you fix an entry, the original and the change both have to remain visible. A tool that lets you silently overwrite a row is not helping you stay compliant.
 
-- Hash-chained, immutable change history
-- US-based hosting with encryption in transit and at rest
-- One-click compliance packs for inspections
-- Retention well beyond the 20-year 4473 archive requirement
+## ATF Ruling 2016-1 — permission to go electronic
+
+Section 478.125 tells you *what* to record. It doesn’t, on its own, say you can keep that record in the cloud. **ATF Ruling 2016-1** is the guidance that authorizes an FFL to maintain the A&D record in an electronic system instead of a physical book — provided the system meets specific conditions around integrity, availability, and inspection.
+
+In practice, a compliant electronic bound book needs to demonstrate:
+
+- **Integrity** — the record is tamper-evident, so an inspector can trust that entries haven’t been quietly altered.
+- **Availability** — you can produce the complete record on demand, at the licensed premises, in a usable format.
+- **Retention** — records are kept for the required period (and 4473s for at least 20 years).
+- **Access for inspection** — an ATF investigator can review the record without you exporting it to some proprietary format they can’t read.
+
+## How that maps to real software
+
+When BoundPro says it’s built for compliance, this is what we mean concretely:
+
+- The ledger columns mirror § 478.125 exactly, with **line numbers preserved** and corrections tracked rather than overwritten.
+- Every entry and edit is **hash-chained and timestamped**, so the record carries its own proof of integrity for Ruling 2016-1.
+- Hosting is **US-based, encrypted in transit and at rest**, with nightly backups.
+- **Audit mode** produces a one-click compliance pack — the ledger, the 4473s, NICS records, and any [3310.4 and 3310.12 reports](/blog/atf-form-3310-4-and-3310-12-explained) — as a single timestamped file for inspection.
+- Records are retained well beyond the 20-year 4473 archive requirement, and you can export the full book as CSV or PDF at any time.
+
+## A note on “ATF-approved”
+
+You’ll see products claim to be “ATF-approved” or “ATF-certified.” Be a little skeptical: **the ATF does not approve, certify, or endorse individual software products.** What it does is authorize *electronic recordkeeping that meets the regulation and Ruling 2016-1*. Any vendor implying they hold a special ATF certification is, at best, being loose with language.
 
 ## What software cannot do for you
 
-Even with the best A and D Software, **the FFL holder remains responsible** for record accuracy. Tools catch deadlines and structure the book; they don’t replace judgment at the counter.
+Even with the best electronic bound book, **the FFL holder remains the responsible party** for the accuracy and completeness of the record. Good software catches deadlines, enforces structure, and makes inspection painless — but it doesn’t replace judgment at the counter, and it doesn’t transfer legal responsibility away from the licensee.
 
-If you want the product view of how we implement this, see [ATF compliance in Features](/features#compliance) and [Audit mode](/features#audit).
+That’s the honest version of “ATF-compliant”: not a badge, but a record that contains what § 478.125 requires, kept in a way Ruling 2016-1 permits, that you can hand to an inspector without a scramble.
+
+If you want the product view of how we implement this, see [ATF compliance in Features](/features#compliance) and [Audit mode](/features#audit) — or read why we built [ATF bound book software](/atf-bound-book-software) around the regulation in the first place.

@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import { ComparisonBody } from "@/components/pages/ComparisonBody";
+import { JsonLd } from "@/components/JsonLd";
+import { breadcrumbLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Compare",
+  title: "FastBound Alternative & Bound Book Software Comparison",
   description:
-    "Honest, cited comparison of BoundPro vs FastBound, Orchid eBound, Easybound, and AIM — pricing, 4473, NFA, API, and audit features.",
+    "Looking for a FastBound alternative? An honest, cited comparison of BoundPro vs FastBound, Orchid eBound, Easybound, and AIM — pricing, 4473, NFA, API, and audit features.",
   alternates: { canonical: "/comparison" },
   openGraph: {
     title: "BoundPro vs FastBound, Orchid, Easybound & AIM",
@@ -14,5 +16,15 @@ export const metadata: Metadata = {
 };
 
 export default function ComparisonPage() {
-  return <ComparisonBody />;
+  return (
+    <>
+      <JsonLd
+        data={breadcrumbLd([
+          { name: "Home", path: "/" },
+          { name: "Compare", path: "/comparison" },
+        ])}
+      />
+      <ComparisonBody />
+    </>
+  );
 }

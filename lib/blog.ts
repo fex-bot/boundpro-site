@@ -8,17 +8,27 @@ export type PostFrontmatter = {
   title: string;
   description: string;
   date: string;
+  updated?: string;
   author?: string;
+  tags?: string[];
+  takeaways?: string[];
   draft?: boolean;
 };
 
-export type PostMeta = PostFrontmatter & {
+export type PostMeta = Omit<PostFrontmatter, "takeaways"> & {
   slug: string;
+  readingTime: number;
 };
 
 export type Post = PostMeta & {
+  takeaways?: string[];
   content: string;
 };
+
+function computeReadingTime(content: string): number {
+  const words = content.trim().split(/\s+/).filter(Boolean).length;
+  return Math.max(1, Math.round(words / 200));
+}
 
 function readPostFile(slug: string): Post | null {
   const fullPath = path.join(postsDirectory, `${slug}.mdx`);
@@ -34,8 +44,12 @@ function readPostFile(slug: string): Post | null {
     title: fm.title,
     description: fm.description,
     date: String(fm.date),
+    updated: fm.updated ? String(fm.updated) : undefined,
     author: fm.author,
+    tags: fm.tags ?? [],
+    takeaways: fm.takeaways ?? [],
     draft: Boolean(fm.draft),
+    readingTime: computeReadingTime(content),
     content,
   };
 }
@@ -70,7 +84,30 @@ export function listPosts(): PostMeta[] {
       title: post.title,
       description: post.description,
       date: post.date,
+      updated: post.updated,
       author: post.author,
+      tags: post.tags,
       draft: post.draft,
+      readingTime: post.readingTime,
     }));
+}
+
+/** Posts most related to `slug`, ranked by shared tags, then recency. */
+export function getRelatedPosts(slug: string, limit = 3): PostMeta[] {
+  const current = readPostFile(slug);
+  if (!current) return [];
+  const currentTags = new Set(current.tags ?? []);
+
+  return listPosts()
+    .filter((p) => p.slug !== slug)
+    .map((p) => ({
+      post: p,
+      shared: (p.tags ?? []).filter((t) => currentTags.has(t)).length,
+    }))
+    .sort((a, b) => {
+      if (b.shared !== a.shared) return b.shared - a.shared;
+      return new Date(b.post.date).getTime() - new Date(a.post.date).getTime();
+    })
+    .slice(0, limit)
+    .map((r) => r.post);
 }
