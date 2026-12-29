@@ -227,7 +227,7 @@ export function ComparisonBody() {
 
                     <tr>
                       <td>Annual billing discount</td>
-                      <td className="cell-center us-col cell-text">15% off</td>
+                      <td className="cell-center us-col cell-text">Monthly billing only</td>
                       <td className="cell-center cell-text">Available</td>
                       <td className="cell-center cell-text">Available</td>
                       <td className="cell-center cell-text">Available<sup className="fn"><a href="#fn3">3</a></sup></td>

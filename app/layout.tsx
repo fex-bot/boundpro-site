@@ -5,6 +5,7 @@ import { Inter, JetBrains_Mono } from "next/font/google";
 import { Footer } from "@/components/Footer";
 import { MobileCTA } from "@/components/MobileCTA";
 import { Nav } from "@/components/Nav";
+import { SignupTracking } from "@/components/SignupTracking";
 import { siteConfig } from "@/lib/site";
 import "./globals.css";
 
@@ -59,6 +60,7 @@ export default function RootLayout({
         <main>{children}</main>
         <Footer />
         <MobileCTA />
+        <SignupTracking />
         <Analytics />
         <SpeedInsights />
       </body>
