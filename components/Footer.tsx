@@ -77,6 +77,9 @@ export function Footer() {
         </div>
         <div className="footer-bottom">
           <span>© 2026 BoundPro Software, LLC. BoundPro is not affiliated with the ATF.</span>
+          <span>
+            <Link href="/terms">Terms</Link> · <Link href="/privacy">Privacy</Link>
+          </span>
           <span>The #1 A and D Software for FFLs.</span>
         </div>
       </div>
