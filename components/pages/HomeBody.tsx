@@ -127,7 +127,7 @@ export function HomeBody() {
               <div className="step">
                 <span className="step-num">1</span>
                 <h3>Import or migrate</h3>
-                <p>Upload a CSV from your existing system — FastBound, Orchid eBound, Easybound, or your own spreadsheet — and match the columns in a preview before anything is saved. Or send us the export and we&apos;ll migrate it with you.</p>
+                <p>Upload a CSV from your existing system — FastBound, Orchid eBound, Easybound, or your own spreadsheet — and bring over your whole book: open inventory, closed dispositions, and original line numbers. Every file is checked before anything is saved.</p>
                 <div className="step-image"><img src="/images/screenshots/ledger.svg" alt="Migrating an existing A and D ledger into BoundPro" width="1200" height="800" loading="lazy" /></div>
               </div>
               <div className="step">

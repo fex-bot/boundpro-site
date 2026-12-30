@@ -30,7 +30,7 @@ const faqs = [
   {
     question: "Can I switch from a paper bound book to an electronic one?",
     answer:
-      "Yes. You can transition to an electronic A&D record at any time. BoundPro imports your existing entries — from a spreadsheet, a competitor's CSV export, or a scanned paper book — while preserving line numbers and acquisition dates so your history stays intact.",
+      "Yes. You can transition to an electronic A&D record at any time. BoundPro imports your existing entries — from a spreadsheet or a competitor's CSV export — while preserving line numbers and acquisition dates so your history stays intact.",
   },
   {
     question: "Do I still need to keep my old paper bound book?",

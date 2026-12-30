@@ -19,7 +19,7 @@ const faqs = [
   {
     question: "Can I migrate my data from FastBound to BoundPro?",
     answer:
-      "Yes. BoundPro's CSV importer reads FastBound's export: column headers are matched automatically, you fix any that are off, preview the rows, then import your in-stock inventory. For closed dispositions and full history, email us your export — hands-on migration help is free on every plan, even Starter.",
+      "Yes. Export your A&D records from FastBound as CSV and upload the file. BoundPro imports open inventory and closed dispositions and keeps your original line numbers. Common column names are matched automatically and you assign the rest. Every file is checked first, and nothing is saved until you confirm. Migration help is free on every plan, even Starter.",
   },
   {
     question: "How is BoundPro different from FastBound?",
@@ -110,8 +110,8 @@ export default function FastBoundAlternativePage() {
             <article className="feature-card">
               <h3>Free migration, history intact</h3>
               <p>
-                Upload your FastBound CSV, check the matched columns in a preview, and import.
-                Hands-on migration help is included on every plan.
+                Upload your FastBound CSV and we bring over open and closed entries with their
+                original line numbers. Every file is checked before anything is saved.
               </p>
             </article>
           </div>

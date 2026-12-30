@@ -135,7 +135,7 @@ export function PricingBody() {
               <details className="faq-item">
                 <summary>Can I import from FastBound, Orchid, Easybound, or AIM?</summary>
                 <div className="faq-body">
-                  Yes. BoundPro has a CSV importer that reads exports from FastBound, Orchid eBound, Easybound, AIM, or your own spreadsheet. Column headers are matched automatically, you fix any that are off, preview the rows, then import your in-stock inventory. For closed dispositions and full history, email us your export — hands-on migration help is free on every plan, even Starter.
+                  Yes. Export your book to CSV from FastBound, Orchid eBound, Easybound, AIM, or your own spreadsheet and upload it. BoundPro imports the full record — open inventory and closed dispositions — and keeps your original line numbers. Common column names are matched automatically and you assign the rest. Every file is checked first, with row-by-row problems listed, and nothing is saved until you confirm. Migration help is free on every plan, even Starter.
                 </div>
               </details>
 

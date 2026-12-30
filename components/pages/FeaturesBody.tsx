@@ -147,11 +147,11 @@ export function FeaturesBody() {
               <div className="feature-text">
                 <span className="section-eyebrow">Bulk Import &amp; Migration</span>
                 <h2>Bring your existing book over in an afternoon.</h2>
-                <p>BoundPro&apos;s CSV importer reads exports from FastBound, Orchid eBound, Easybound, AIM, or your own spreadsheet — automatic column matching, firearm-type normalization, and a preview before anything is saved. Hands-on migration help is free on every plan.</p>
+                <p>Export your book to CSV from FastBound, Orchid eBound, Easybound, AIM, or your own spreadsheet and upload it. BoundPro imports open inventory and closed dispositions, keeps your original line numbers, and checks every row before anything is saved. Migration help is free on every plan.</p>
                 <ul className="feature-list">
-                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Automatic column matching for common export headers</li>
-                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Column mapper for anything that doesn&apos;t match</li>
-                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Preview before import, with row-level errors reported</li>
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Full history: acquisitions, sources, and dispositions</li>
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Original line numbers kept, permanent once imported</li>
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Common columns matched automatically; a check run lists every problem row before you import</li>
                   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Free migration assist on every plan, including Starter</li>
                 </ul>
               </div>
