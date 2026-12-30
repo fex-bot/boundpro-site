@@ -117,7 +117,6 @@ export function FeaturesBody() {
                   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> REST API with pagination, idempotency keys, and rate limits</li>
                   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Webhooks for acquisition, disposition, 4473 completed, NICS response</li>
                   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> CSV import scheduled or ad-hoc</li>
-                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> SAML SSO &amp; SCIM (Enterprise)</li>
                 </ul>
               </div>
               <div className="feature-visual">
@@ -148,11 +147,11 @@ export function FeaturesBody() {
               <div className="feature-text">
                 <span className="section-eyebrow">Bulk Import &amp; Migration</span>
                 <h2>Bring your existing book over in an afternoon.</h2>
-                <p>BoundPro ships with importers for FastBound, Orchid eBound, Easybound, and AIM CSV exports — column mapping, status normalization, line-number preservation, and dry-run preview. White-glove migration is free on every plan.</p>
+                <p>Export your book to CSV from FastBound, Orchid eBound, Easybound, AIM, or your own spreadsheet and upload it. BoundPro imports open inventory and closed dispositions, keeps your original line numbers, and checks every row before anything is saved. Migration help is free on every plan.</p>
                 <ul className="feature-list">
-                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Pre-built mappings for FastBound, Orchid, Easybound, AIM</li>
-                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Generic CSV importer with column mapper</li>
-                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Dry-run preview with row-level validation before commit</li>
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Full history: acquisitions, sources, and dispositions</li>
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Original line numbers kept, permanent once imported</li>
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Common columns matched automatically; a check run lists every problem row before you import</li>
                   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Free migration assist on every plan, including Starter</li>
                 </ul>
               </div>

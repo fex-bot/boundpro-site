@@ -127,13 +127,13 @@ export function HomeBody() {
               <div className="step">
                 <span className="step-num">1</span>
                 <h3>Import or migrate</h3>
-                <p>Upload a CSV from your existing system — FastBound, Orchid eBound, Easybound, or your own spreadsheet — and we map the columns. Or scan in your paper book one entry at a time.</p>
+                <p>Upload a CSV from your existing system — FastBound, Orchid eBound, Easybound, or your own spreadsheet — and bring over your whole book: open inventory, closed dispositions, and original line numbers. Every file is checked before anything is saved.</p>
                 <div className="step-image"><img src="/images/screenshots/ledger.svg" alt="Migrating an existing A and D ledger into BoundPro" width="1200" height="800" loading="lazy" /></div>
               </div>
               <div className="step">
                 <span className="step-num">2</span>
                 <h3>Run the front counter</h3>
-                <p>Start a 4473 from any in-stock firearm in two clicks. Hand the buyer a QR code on a printout or tablet — they sign on their own phone. Submit to NICS without leaving the form.</p>
+                <p>Start a 4473 from any in-stock firearm in two clicks. Hand the buyer a QR code on a printout or tablet — they sign on their own phone. Record the NICS transaction number and response right on the form.</p>
                 <div className="step-image"><img src="/images/screenshots/4473.svg" alt="Running a Form 4473 with QR-code buyer signing" width="1200" height="800" loading="lazy" /></div>
               </div>
               <div className="step">
@@ -213,7 +213,7 @@ export function HomeBody() {
                 <div className="pricing-tag">For chains, distributors &amp; manufacturers</div>
                 <ul className="pricing-features">
                   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Unlimited FFLs &amp; locations</li>
-                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Webhooks &amp; SSO (SAML)</li>
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Outbound webhooks</li>
                   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> White-glove onboarding</li>
                   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Dedicated account manager</li>
                 </ul>
@@ -261,7 +261,7 @@ export function HomeBody() {
                 <div className="feature-icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
                 </div>
-                <p className="testimonial-quote">Real humans help you migrate from FastBound, Orchid, or Easybound — and stay on chat if you get stuck. Start free and see it with your own book.</p>
+                <p className="testimonial-quote">Real humans help you migrate from FastBound, Orchid, or Easybound — and answer email if you get stuck. Start free and see it with your own book.</p>
                 <div className="testimonial-author">
                   <div><strong>We help you switch</strong></div>
                 </div>
@@ -274,7 +274,7 @@ export function HomeBody() {
         <section className="final-cta">
           <div className="container">
             <h2>Ready to retire your paper bound book?</h2>
-            <p>14-day free trial. No credit card. No per-transaction fees. Real humans on chat if you get stuck during migration.</p>
+            <p>14-day free trial. No credit card. No per-transaction fees. Real humans on email if you get stuck during migration.</p>
             <div className="hero-ctas">
               <a href="https://app.boundpro.app/signup" className="btn btn-amber btn-lg">Start your free trial</a>
               <a href="/comparison" className="btn btn-ghost btn-lg" style={{ color: "#fff", background: "rgba(255,255,255,0.08)" }}>Compare to FastBound &amp; Orchid →</a>

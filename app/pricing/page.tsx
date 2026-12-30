@@ -58,7 +58,7 @@ const productLd = {
       price: "199.00",
       priceCurrency: "USD",
       description:
-        "A and D Software for chains, distributors, and manufacturers. Unlimited FFLs, webhooks, SSO, dedicated account manager.",
+        "A and D Software for chains, distributors, and manufacturers. Unlimited FFLs, webhooks, dedicated account manager.",
       brand: { "@type": "Brand", name: "BoundPro" },
       offers: {
         "@type": "Offer",
@@ -84,12 +84,12 @@ const pricingFaqLd = faqLd([
   {
     question: "Can I import from FastBound, Orchid, Easybound, or AIM?",
     answer:
-      "Yes. We ship importers with pre-built column mappings for FastBound, Orchid eBound, Easybound, and AIM CSV exports. You upload, we map, you preview, you commit — line numbers and acquisition dates are preserved. Free white-glove migration is included on every plan, even Starter.",
+      "Yes. Export your book to CSV from FastBound, Orchid eBound, Easybound, AIM, or your own spreadsheet and upload it. BoundPro imports the full record — open inventory and closed dispositions — and keeps your original line numbers. Common column names are matched automatically and you assign the rest. Every file is checked first, with row-by-row problems listed, and nothing is saved until you confirm. Migration help is free on every plan, even Starter.",
   },
   {
     question: "What happens after my 14-day trial?",
     answer:
-      "If you don't add a payment method, your account moves to a 30-day read-only state — you can export everything but you can't add new entries. After 30 days the account is paused. We'll never delete your data without 60 days' notice and an export download link.",
+      "Your account is paused until you choose a plan — you can't add new entries, and nothing is deleted. Subscribe from Settings → Billing and everything is where you left it. We'll never delete your data without 60 days' notice and an export download link.",
   },
   {
     question: "Are there per-transaction or per-4473 fees?",
@@ -109,7 +109,7 @@ const pricingFaqLd = faqLd([
   {
     question: "Can I cancel anytime?",
     answer:
-      "Yes. Cancel from Settings — no phone call, no retention email. We'll prorate the current month and give you a 90-day window to export your data.",
+      "Yes. Cancel from Settings → Billing — no phone call, no retention email. Export your bound book as CSV or PDF before you cancel; if you need a copy afterward, email us and we'll send it.",
   },
 ]);
 

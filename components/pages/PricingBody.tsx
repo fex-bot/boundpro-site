@@ -42,9 +42,9 @@ export function PricingBody() {
                   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Dealer-sample workflow</li>
                   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> REST API access</li>
                   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Per-user permissions (5 seats included)</li>
-                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Priority chat &amp; email support</li>
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Priority email support</li>
                 </ul>
-                <div className="pricing-cta"><a className="btn btn-primary btn-lg" href="https://app.boundpro.app/signup?plan=pro">Start Pro trial</a></div>
+                <div className="pricing-cta"><a className="btn btn-primary btn-lg" href="https://app.boundpro.app/signup?plan=professional">Start Pro trial</a></div>
               </div>
 
               <div className="pricing-card">
@@ -55,7 +55,6 @@ export function PricingBody() {
                   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> <strong>Unlimited FFLs &amp; locations</strong></li>
                   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Everything in Professional</li>
                   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Outbound webhooks (signed HTTPS)</li>
-                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> SAML SSO &amp; SCIM provisioning</li>
                   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Custom user roles &amp; unlimited seats</li>
                   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> White-glove onboarding &amp; migration</li>
                   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Dedicated account manager</li>
@@ -67,7 +66,7 @@ export function PricingBody() {
             </div>
 
             <p style={{ textAlign: "center", marginTop: "40px", color: "var(--slate-500)", fontSize: "14px" }}>
-              All plans include a 14-day free trial · no credit card required · pricing in USD · annual billing saves 15%
+              All plans include a 14-day free trial · no credit card required · pricing in USD
             </p>
           </div>
         </section>
@@ -101,9 +100,8 @@ export function PricingBody() {
                     <tr><td>NFA registry &amp; SOT tracking</td><td className="cell-center cell-no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td className="cell-center us-col cell-yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg></td><td className="cell-center cell-yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
                     <tr><td>REST API access</td><td className="cell-center cell-no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td className="cell-center us-col cell-yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg></td><td className="cell-center cell-yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
                     <tr><td>Webhooks</td><td className="cell-center cell-no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td className="cell-center us-col cell-no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td className="cell-center cell-yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
-                    <tr><td>SAML SSO &amp; SCIM</td><td className="cell-center cell-no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td className="cell-center us-col cell-no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td className="cell-center cell-yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
                     <tr><td>White-glove onboarding</td><td className="cell-center cell-text">Self-serve</td><td className="cell-center us-col cell-text">Migration help</td><td className="cell-center cell-yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
-                    <tr><td>Support</td><td className="cell-center cell-text">Email · 1 BD</td><td className="cell-center us-col cell-text">Priority chat</td><td className="cell-center cell-text">Dedicated AM</td></tr>
+                    <tr><td>Support</td><td className="cell-center cell-text">Email · 1 BD</td><td className="cell-center us-col cell-text">Priority email</td><td className="cell-center cell-text">Dedicated AM</td></tr>
                   </tbody>
                 </table>
               </div>
@@ -137,14 +135,14 @@ export function PricingBody() {
               <details className="faq-item">
                 <summary>Can I import from FastBound, Orchid, Easybound, or AIM?</summary>
                 <div className="faq-body">
-                  Yes. We ship importers with pre-built column mappings for FastBound, Orchid eBound, Easybound, and AIM CSV exports. You upload, we map, you preview, you commit — line numbers and acquisition dates are preserved. Free white-glove migration is included on every plan, even Starter.
+                  Yes. Export your book to CSV from FastBound, Orchid eBound, Easybound, AIM, or your own spreadsheet and upload it. BoundPro imports the full record — open inventory and closed dispositions — and keeps your original line numbers. Common column names are matched automatically and you assign the rest. Every file is checked first, with row-by-row problems listed, and nothing is saved until you confirm. Migration help is free on every plan, even Starter.
                 </div>
               </details>
 
               <details className="faq-item">
                 <summary>What happens after my 14-day trial?</summary>
                 <div className="faq-body">
-                  If you don't add a payment method, your account moves to a 30-day read-only state — you can export everything but you can't add new entries. After 30 days the account is paused. We'll never delete your data without 60 days' notice and an export download link.
+                  Your account is paused until you choose a plan — you can't add new entries, and nothing is deleted. Subscribe from Settings → Billing and everything is where you left it. We'll never delete your data without 60 days' notice and an export download link.
                 </div>
               </details>
 
@@ -172,7 +170,7 @@ export function PricingBody() {
               <details className="faq-item">
                 <summary>Can I cancel anytime?</summary>
                 <div className="faq-body">
-                  Yes. Cancel from Settings — no phone call, no retention email. We'll prorate the current month and give you a 90-day window to export your data.
+                  Yes. Cancel from Settings → Billing — no phone call, no retention email. Export your bound book as CSV or PDF before you cancel; if you need a copy afterward, email us and we'll send it.
                 </div>
               </details>
             </div>
