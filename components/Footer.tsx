@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { CookiePreferencesLink } from "@/components/CookiePreferencesLink";
 
 export function Footer() {
   return (
@@ -82,6 +83,12 @@ export function Footer() {
           <span>© 2026 BoundPro Software, LLC. BoundPro is not affiliated with the ATF.</span>
           <span>
             <Link href="/terms">Terms</Link> · <Link href="/privacy">Privacy</Link>
+            {process.env.NEXT_PUBLIC_GA_ID ? (
+              <>
+                {" · "}
+                <CookiePreferencesLink />
+              </>
+            ) : null}
           </span>
           <span>The #1 A and D Software for FFLs.</span>
         </div>

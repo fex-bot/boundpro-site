@@ -221,8 +221,10 @@ export default function PrivacyPage() {
           sign-in and password-reset links. The website stores sign-up campaign parameters in your
           browser&rsquo;s session storage for the length of your visit. We also use analytics
           cookies set by Google Analytics to measure how the website and application are used; these
-          help us understand traffic and improve the Service. We do not use third-party advertising
-          cookies and do not use analytics data for advertising.
+          help us understand traffic and improve the Service. Analytics cookies are set only after
+          you accept them in the cookie banner shown on your first visit, and you can change your
+          choice at any time using &ldquo;Cookie preferences&rdquo; in the footer. We do not use
+          third-party advertising cookies and do not use analytics data for advertising.
         </p>
 
         <h2>10. Children</h2>
