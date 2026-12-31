@@ -26,7 +26,7 @@ export default function PrivacyPage() {
       />
       <header>
         <h1>Privacy Policy</h1>
-        <div className="blog-meta">Last updated: December 30, 2026</div>
+        <div className="blog-meta">Last updated: December 31, 2026</div>
       </header>
 
       <div className="blog-prose">
@@ -91,12 +91,15 @@ export default function PrivacyPage() {
         </p>
         <h3>Usage and device information</h3>
         <p>
-          We use Vercel Web Analytics and Speed Insights to understand how the website and
-          application are used and how they perform: pages viewed, referring page, approximate
-          location derived from IP address, browser and device type, and events such as clicking a
-          sign-up button. We also record the page and campaign parameters that led to a sign-up,
-          and milestones inside the application such as confirming an email address or starting
-          checkout. Our servers and providers keep standard logs.
+          We use Vercel Web Analytics and Speed Insights, and Google Analytics 4, to understand how
+          the website and application are used and how they perform: pages viewed, referring page,
+          approximate location derived from IP address, browser and device type, and events such as
+          clicking a sign-up button. Google Analytics is provided by Google and sets its own
+          cookies; it may process this usage data on Google&rsquo;s servers, including in the United
+          States. We also record the page and campaign parameters that led to a sign-up, and
+          milestones inside the application such as confirming an email address or starting
+          checkout. We use this analytics data only in aggregate to measure and improve the Service,
+          not for advertising. Our servers and providers keep standard logs.
         </p>
         <h3>Communications</h3>
         <p>What you send us when you email us or ask for support.</p>
@@ -142,6 +145,7 @@ export default function PrivacyPage() {
               <li>Stripe: payment processing</li>
               <li>Resend: transactional email delivery</li>
               <li>Vercel: hosting and analytics</li>
+              <li>Google: website and product analytics (Google Analytics)</li>
             </ul>
           </li>
           <li>
@@ -215,8 +219,10 @@ export default function PrivacyPage() {
         <p>
           The application uses cookies that are necessary to keep you signed in and to complete
           sign-in and password-reset links. The website stores sign-up campaign parameters in your
-          browser&rsquo;s session storage for the length of your visit. We do not use third-party
-          advertising cookies.
+          browser&rsquo;s session storage for the length of your visit. We also use analytics
+          cookies set by Google Analytics to measure how the website and application are used; these
+          help us understand traffic and improve the Service. We do not use third-party advertising
+          cookies and do not use analytics data for advertising.
         </p>
 
         <h2>10. Children</h2>
