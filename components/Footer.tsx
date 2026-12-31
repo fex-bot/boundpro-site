@@ -47,6 +47,9 @@ export function Footer() {
             <h4>Company</h4>
             <ul>
               <li>
+                <Link href="/demo">Book a demo</Link>
+              </li>
+              <li>
                 <Link href="/about">About</Link>
               </li>
               <li>

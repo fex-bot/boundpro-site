@@ -217,7 +217,7 @@ export function HomeBody() {
                   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> White-glove onboarding</li>
                   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Dedicated account manager</li>
                 </ul>
-                <div className="pricing-cta"><a className="btn btn-secondary btn-lg" href="mailto:sales@boundpro.app?subject=BoundPro%20Enterprise%20demo">Book a demo</a></div>
+                <div className="pricing-cta"><a className="btn btn-secondary btn-lg" href="/demo">Book a demo</a></div>
               </div>
             </div>
 
