@@ -1,5 +1,6 @@
 "use client";
 
+import { sendGAEvent } from "@next/third-parties/google";
 import { track } from "@vercel/analytics";
 import { useEffect } from "react";
 
@@ -61,10 +62,12 @@ export function SignupTracking() {
       const href = link.getAttribute("href") ?? "";
 
       if (href.startsWith("mailto:")) {
-        track("contact_click", {
+        const contactProps = {
           location: ctaLocation(link),
           to: href.slice(7).split("?")[0],
-        });
+        };
+        track("contact_click", contactProps);
+        sendGAEvent("event", "contact_click", contactProps);
         return;
       }
       if (!href.startsWith(SIGNUP_PREFIX)) return;
@@ -79,10 +82,12 @@ export function SignupTracking() {
       // Rewrite before the browser follows the link (also covers new-tab clicks).
       link.href = url.toString();
 
-      track("signup_cta_click", {
+      const signupProps = {
         location: ctaLocation(link),
         plan: url.searchParams.get("plan") ?? "none",
-      });
+      };
+      track("signup_cta_click", signupProps);
+      sendGAEvent("event", "signup_cta_click", signupProps);
     }
 
     // Capture phase + auxclick: runs before navigation, and on middle-click.
